@@ -31,7 +31,7 @@ I built and operated a simulated Security Operations Center (SOC) using Wazuh, U
 
 ## Technical Report
 
-[View Full Technical Project Report (PDF)](./SOC-Threat-Detection-Incident-Response.pdf)
+[Download Full Technical Project Report (PDF)](https://github.com/AndyCadetIT/soc-threat-detection-incident-response/releases/download/v1.0/SOC-Threat-Detection-Incident-Response-Rewiew.pdf)
 
 ## Scope
 
